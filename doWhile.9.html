@@ -1,0 +1,42 @@
+<script>
+    let tahapInstalasi = ["Download file", "Extract file", "Install program", "Setup konfigurasi"];
+    let berhasil = false;
+    let percobaan = 0;
+
+        do {
+        percobaan++;
+        console.log("=== PERCOBAAN INSTALASI " + percobaan + " ===");
+        let gagal = false;
+
+        for (let i = 0; i < tahapInstalasi.length; i++) {
+          
+            if (Math.random() < 0.3) {
+            console.log(tahapInstalasi[i] + "... GAGAL!");
+            gagal = true;
+            break;
+            } else {
+            console.log(tahapInstalasi[i] + "... berhasil");
+            }
+        }
+
+        if (!gagal) {
+            berhasil = true;
+            break;
+        } else {
+           
+            let ulang = prompt("Instalasi gagal! Coba lagi? (y/n): ");
+            console.log("Instalasi gagal! Coba lagi? (y/n): " + ulang);
+            if (ulang !== "y") {
+            break;
+            }
+        }
+
+        } while (!berhasil);
+
+        if (berhasil) {
+        console.log("Instalasi berhasil dalam " + percobaan + " percobaan!");
+        } else {
+        console.log("Instalasi dibatalkan setelah " + percobaan + " percobaan.");
+        }
+
+</script>

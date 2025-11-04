@@ -1,0 +1,25 @@
+<script>
+  let dadu;
+  let mainLagi;
+  let totalSkor = 0;
+
+    do {
+      console.log("Melempar dadu...");
+      dadu = Math.floor(Math.random() * 6) + 1;
+      console.log("Hasil: " + dadu);
+
+      totalSkor += dadu;
+
+      if (dadu === 6) {
+        console.log("JACKPOT! Bonus lemparan!");
+        let bonus = Math.floor(Math.random() * 6) + 1;
+        totalSkor += bonus;
+      }
+
+      console.log("Total skor: " + totalSkor);
+      mainLagi = prompt("Main lagi? (y/n): ");
+    } while (mainLagi === "y");
+
+  console.log("Game selesai! Total skor: " + totalSkor);
+
+</script>

@@ -1,0 +1,21 @@
+<script>
+    let tahap = ["Mengisi air", "Mencuci", "Membilas", "Mengeringkan"];
+    let tambahBilas;
+    let siklusSelesai = 0;
+
+        do {
+        siklusSelesai++;
+        console.log("=== SIKLUS PENCUCIAN " + siklusSelesai + " ===");
+
+        for (let i = 0; i < tahap.length; i++) {
+            console.log(tahap[i] + "... selesai");
+        }
+
+        tambahBilas = prompt("Tambah siklus pembilasan? (y/n): ");
+        console.log("Tambah siklus pembilasan? (y/n): " + tambahBilas);
+
+        } while (tambahBilas === "y");
+
+        console.log("Mesin cuci selesai! Total siklus: " + siklusSelesai);
+
+</script>

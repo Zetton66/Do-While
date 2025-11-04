@@ -1,0 +1,37 @@
+<script>
+    let antrian = ["Budi", "Sari", "Andi"];
+    let nasabahDilayani = 0;
+    let adaNasabahBaru;
+
+        do {
+        
+        if (antrian.length > 0) {
+            let nasabah = antrian.shift();
+            console.log("Melayani nasabah: " + nasabah);
+            nasabahDilayani++;
+
+            if (antrian.length > 0) {
+            console.log("Sisa antrian: " + antrian.length + " orang");
+            } else {
+            console.log("Antrian kosong.");
+            }
+        }
+
+        if (antrian.length === 0) {
+            adaNasabahBaru = prompt("Ada nasabah baru yang datang? (y/n): ");
+            console.log("Ada nasabah baru yang datang? (y/n): " + adaNasabahBaru);
+
+            if (adaNasabahBaru === "y") {
+            let namaBaru = prompt("Nasabah baru: ");
+            console.log("Nasabah baru: " + namaBaru);
+            antrian.push(namaBaru);
+            } else {
+            break; // keluar jika tidak ada nasabah baru
+            }
+        }
+
+        } while (antrian.length > 0);
+
+        console.log("Bank tutup. Total nasabah dilayani: " + nasabahDilayani);
+
+</script>
